@@ -10,7 +10,7 @@
 **Learning by building. Growing through coding.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/str-manan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manan-gupta-850252308?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 <br/>
 
@@ -105,7 +105,7 @@ I share my learning journey, college experiences, projects and participation in 
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manan-gupta-850252308?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram)](YOUR_INSTAGRAM_URL)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-manangupta.in-E4405F?style=for-the-badge&logo=instagram)](YOUR_INSTAGRAM_URL)
 
 </div>
 
