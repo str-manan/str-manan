@@ -73,7 +73,9 @@ I'm currently strengthening my programming fundamentals and working towards beco
 
 ---
 
-## Connect With LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manan-gupta-850252308?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manan-gupta-850252308?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ---
 
