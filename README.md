@@ -20,7 +20,7 @@ Hi, I'm **Manan Gupta**, a BCA student passionate about programming, technology 
 I'm currently strengthening my programming fundamentals and working towards becoming a Software Engineer.
 
 - Currently pursuing BCA.
-- Learning C Programming and Web Development.
+- Learning C Programming.
 - Exploring Data Structures and Algorithms.
 - Interested in Hackathons and Coding Competitions.
 - Believe in learning through practical projects.
