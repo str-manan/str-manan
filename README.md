@@ -26,7 +26,7 @@ I enjoy learning new technologies, solving programming problems, participating i
 
 **Current Direction:**
 
-`C Programming` → `DSA` → `Web Development` → `Software Engineering`
+`C Programming` → `DSA`  → `C++` → `Java` → `Software Engineering`
 
 ---
 
