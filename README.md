@@ -1,33 +1,32 @@
 
 <div align="center">
 
+<img src="https://github.com/str-manan.png" width="150" alt="Manan Gupta" />
+
 # MANAN GUPTA
 
-### Aspiring Software Engineer | BCA Student
+### Aspiring Software Engineer • BCA Student • Tech Enthusiast
 
-Building skills. Writing code. Creating solutions.
+**Learning by building. Growing through coding.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-str--manan-181717?style=for-the-badge&logo=github)](https://github.com/str-manan)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/str-manan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-Hi, I'm **Manan Gupta**, a BCA student passionate about programming, technology and software development.
+I'm **Manan Gupta**, a BCA student passionate about programming, technology and software development.
 
-I'm currently strengthening my programming fundamentals and working towards becoming a Software Engineer.
+Currently, I'm building a strong foundation in computer science and programming while working towards my goal of becoming a Software Engineer.
 
-- Currently pursuing BCA.
-- Learning C Programming.
-- Exploring Data Structures and Algorithms.
-- Interested in Hackathons and Coding Competitions.
-- Believe in learning through practical projects.
+I enjoy learning new technologies, solving programming problems, participating in hackathons and turning ideas into practical projects.
 
-**My Learning Path:**
+**Current Direction:**
 
-`C Programming` → `DSA` → `C++` → `Java` → `Software Engineering`
+`C Programming` → `DSA` → `Web Development` → `Software Engineering`
 
 ---
 
@@ -35,33 +34,50 @@ I'm currently strengthening my programming fundamentals and working towards beco
 
 | Area | Focus |
 |---|---|
-| C Programming | Logic building and problem solving |
-| Web Development | HTML, CSS, JavaScript |
-| DSA | Algorithmic thinking |
-| Git & GitHub | Version control and projects |
-| Core CS | Computer Science fundamentals |
+| C Programming | Fundamentals, logic building and problem solving |
+| DSA | Data structures and algorithms |
+| Web Development | HTML, CSS and JavaScript |
+| Git & GitHub | Version control and project management |
+| Core CS | Operating Systems, Computer Architecture and DBMS |
 
 ---
 
-## Tech Stack & Tools
+## Projects
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+### 01 — C Programming Practice
+
+Building programming fundamentals through practical C programs.
+
+### 02 — Area of Circle
+
+A beginner-friendly C programming project implementing basic mathematical calculations.
+
+### 03 — Upcoming Projects
+
+Exploring web development and practical software projects.
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,html,css,js,git,github,vscode&theme=dark" />
+
+</div>
 
 ---
 
 ## Achievements
 
-- 2nd Winner – Underrated Startup Hunt.
-- Mr. Consistent – 100% Attendance Recognition.
+- **2nd Winner** — Underrated Startup Hunt.
+- **Mr. Consistent** — 100% Attendance Recognition.
+- Participated in technical and entrepreneurial college activities.
+- Attended an IBM learning and exposure event.
 
 ---
 
-## GitHub Statistics
+## GitHub
 
 <div align="center">
 
@@ -69,20 +85,30 @@ I'm currently strengthening my programming fundamentals and working towards beco
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=str-manan&layout=compact&theme=github_dark&hide_border=true)
 
+[![GitHub Streak](https://streak-stats.demolab.com?user=str-manan&theme=dark&hide_border=true)](https://github.com/str-manan)
+
 </div>
 
 ---
 
-## Connect With Me
+## Beyond the Code
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manan-gupta-850252308?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+I share my learning journey, college experiences, projects and participation in technical competitions.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram)](YOUR_INSTAGRAM_URL)
+
+</div>
 
 ---
 
 <div align="center">
 
-**Thanks for visiting my profile!**
+### BUILD → LEARN → CREATE → IMPROVE
 
-*Keep Learning. Keep Building.*
+*Thanks for visiting my GitHub profile!*
 
 </div>
