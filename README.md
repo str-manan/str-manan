@@ -27,7 +27,7 @@ I'm currently strengthening my programming fundamentals and working towards beco
 
 **My Learning Path:**
 
-`C Programming` → `DSA` → `C++` → 'Java' → `Software Engineering`
+`C Programming` → `DSA` → `C++` → `Java' → `Software Engineering`
 
 ---
 
