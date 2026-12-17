@@ -14,7 +14,7 @@
 
 <br/>
 
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-manangupta.in-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](YOUR_INSTAGRAM_URL)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](YOUR_INSTAGRAM_URL)
 
 </div>
 
