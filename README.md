@@ -103,11 +103,8 @@ I share my learning journey, college experiences, projects and participation in 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manan-gupta-850252308?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-manangupta.in-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/manangupta.in?fqnt=MWV4OGd3Njk1aG51dQ==)
-
-[![Facebook](https://img.shields.io/badge/FACEBOOK-manangupta.in-E4405F?style=for-the-badge&logo=facebook)](https://www.facebook.com/manangupta.in?fqnt=MWV4OGd3Njk1aG51dQ==)
+[![GitHub](https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github)](https://github.com/str-manan) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram)](YOUR_INSTAGRAM_URL)
 
 </div>
 
