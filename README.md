@@ -118,7 +118,7 @@ I share my learning journey, college experiences, projects and participation in 
     <img src="https://img.shields.io/badge/THREADS-FOLLOW-000000?style=for-the-badge&logo=threads&logoColor=white&labelColor=555555">
   </a>
 
-<a href="YOUR_X_LINK">
+<a href="https://x.com/MananGupta0808">
     <img src="https://img.shields.io/badge/X-FOLLOW-000000?style=flat&logo=x&logoColor=white&logoColor=555555">
   </a>
 </p>
