@@ -102,7 +102,7 @@ I share my learning journey, college experiences, projects and participation in 
   <a href="https://str-manan.github.io/manan-gupta-tech/">
     <img src="https://img.shields.io/badge/▲_PORTFOLIO-VISIT-555555?style=for-the-badge&labelColor=555555&color=111111">
   </a>
-  <a href="YOUR_LINKEDIN_LINK">
+  <a href="https://www.linkedin.com/in/manan-gupta-850252308?utm_source=share_via&utm_content=profile&utm_medium=member_android">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&labelColor=555555">
   </a>
 
