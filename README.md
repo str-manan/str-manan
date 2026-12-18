@@ -9,7 +9,7 @@
 
 **Learning by building. Growing through coding.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/str-manan)
+[![GitHub](https://img.shields.io/badge/GitHub-str-manan-181717?style=for-the-badge&logo=github)](https://github.com/str-manan)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manan-gupta-850252308?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/manangupta.in?fqnt=MWV4OGd3Njk1aG51dQ==)
 <br/>
