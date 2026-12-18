@@ -99,7 +99,7 @@ Exploring web development and practical software projects.
 I share my learning journey, college experiences, projects and participation in technical competitions.
 
 <p align="center">
-  <a href="YOUR_PORTFOLIO_LINK">
+  <a href="https://str-manan.github.io/manan-gupta-tech/">
     <img src="https://img.shields.io/badge/▲_PORTFOLIO-VISIT-555555?style=for-the-badge&labelColor=555555&color=111111">
   </a>
   <a href="YOUR_LINKEDIN_LINK">
