@@ -103,8 +103,21 @@ I share my learning journey, college experiences, projects and participation in 
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github)](https://github.com/str-manan) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram)](YOUR_INSTAGRAM_URL) [![Facebook](https://img.shields.io/badge/FACEBOOK-FOLLOW-1877F2?style=for-the-badge&logo=facebook)](YOUR_FACEBOOK_URL)
+<p align="center">
+  <a href="YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/▲_PORTFOLIO-VISIT-181818?style=for-the-badge"/>
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <br/>
+  <a href="YOUR_INSTAGRAM_URL">
+    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="YOUR_FACEBOOK_URL">
+    <img src="https://img.shields.io/badge/FACEBOOK-FOLLOW-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+  </a>
+</p>
 
 </div>
 
