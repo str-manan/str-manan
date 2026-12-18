@@ -106,8 +106,8 @@ I share my learning journey, college experiences, projects and participation in 
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&labelColor=555555">
   </a>
 
-<a href="YOUR_LINKEDIN_LINK">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&labelColor=555555">
+<a href="YOUR_INSTAGRAM_LINK">
+    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-0077B5?style=for-the-badge&labelColor=555555">
   </a>
 
 <a href="YOUR_LINKEDIN_LINK">
