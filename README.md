@@ -114,7 +114,7 @@ I share my learning journey, college experiences, projects and participation in 
     <img src="https://img.shields.io/badge/FACEBOOK-FOLLOW-0866FF?style=flat&logo=facebook&logoColor=white&logoColor=555555">
   </a>
 
-<a href="YOUR_THREADS_LINK">
+<a href="https://www.threads.com/@manangupta.in">
     <img src="https://img.shields.io/badge/THREADS-FOLLOW-000000?style=for-the-badge&logo=threads&logoColor=white&labelColor=555555">
   </a>
 
