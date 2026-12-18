@@ -106,7 +106,7 @@ I share my learning journey, college experiences, projects and participation in 
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&labelColor=555555">
   </a>
 
-<a href="YOUR_INSTAGRAM_LINK">
+<a href="https://www.instagram.com/manangupta.in?fqnt=MWV4OGd3Njk1aG51dQ==">
     <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=555555">
   </a>
 
