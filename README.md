@@ -111,7 +111,7 @@ I share my learning journey, college experiences, projects and participation in 
   </a>
 
 <a href="YOUR_FACEBOOK_LINK">
-    <img src="https://img.shields.io/badge/FACEBOOK-FOLLOW-0866FF?style=for-the-badge&logo=facebook&logoColor=white&logoColor=555555">
+    <img src="https://img.shields.io/badge/FACEBOOK-FOLLOW-0866FF?style=flat&logo=facebook&logoColor=white&logoColor=555555">
   </a>
 </p>
 
