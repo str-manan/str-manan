@@ -110,7 +110,7 @@ I share my learning journey, college experiences, projects and participation in 
     <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=555555">
   </a>
 
-<a href="YOUR_FACEBOOK_LINK">
+<a href="https://www.facebook.com/share/1FRVCkpXZM/">
     <img src="https://img.shields.io/badge/FACEBOOK-FOLLOW-0866FF?style=flat&logo=facebook&logoColor=white&logoColor=555555">
   </a>
 
