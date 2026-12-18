@@ -107,7 +107,7 @@ I share my learning journey, college experiences, projects and participation in 
   </a>
 
 <a href="YOUR_INSTAGRAM_LINK">
-    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=555555">
+    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=flat&logo=instagram&logoColor=white&labelColor=555555">
   </a>
 
 <a href="YOUR_LINKEDIN_LINK">
