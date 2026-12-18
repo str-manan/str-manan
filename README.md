@@ -25,7 +25,7 @@ I'm **Manan Gupta**, a BCA student passionate about programming, technology and 
 
 Currently, I'm building a strong foundation in computer science and programming while working towards my goal of becoming a Software Engineer.
 
-I enjoy learning new technologies, solving programming problems, participating in hackathons and turning ideas into practical projects.
+I enjoy learning new technologies, solving programming problems and turning ideas into practical projects.
 
 **Current Direction:**
 
