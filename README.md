@@ -39,7 +39,7 @@ I enjoy learning new technologies, solving programming problems and turning idea
 |---|---|
 | C Programming | Fundamentals, logic building and problem solving |
 | DSA | Data structures and algorithms |
-| C++ | HTML, CSS and JavaScript |
+| C++ | Automation, Inheritance, OOPS, Abstraction, Incapsulation|
 | Git & GitHub | Version control and project management |
 | Core CS | Operating Systems, Computer Architecture and DBMS |
 
