@@ -107,6 +107,8 @@ I share my learning journey, college experiences, projects and participation in 
 
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-manangupta.in-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/manangupta.in?fqnt=MWV4OGd3Njk1aG51dQ==)
 
+[![Facebook](https://img.shields.io/badge/FACEBOOK-manangupta.in-E4405F?style=for-the-badge&logo=facebook)](https://www.facebook.com/manangupta.in?fqnt=MWV4OGd3Njk1aG51dQ==)
+
 </div>
 
 ---
