@@ -86,7 +86,7 @@ Exploring web development and practical software projects.
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=str-manan&show_icons=true&theme=github_dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=str-manan&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=str-manan&layout=compact&theme=github_dark&hide_border=true
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=str-manan&theme=dark&hide_border=true)](https://github.com/str-manan)
 
